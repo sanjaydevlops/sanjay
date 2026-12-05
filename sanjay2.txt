@@ -2,4 +2,4 @@
 sanjay is bad booy 
 =======
 sanjay is beautiful
->>>>>>> 9a28e3cca80ed31bf9aa50b9998a943e9bacf8c2
+>>>>>>> 9a28e3cca80ed31bf9aa50b9998a943e9
